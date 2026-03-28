@@ -67,7 +67,7 @@ body {
 .main {
   display: grid;
   grid-template-columns: 40% 1fr;
-  gap: 60px;
+  gap: 30px;
   align-items: start;
 }
 
@@ -111,7 +111,6 @@ body {
 
 .skills, .education, .code, .projects, .language, .contacts {
   grid-column: 2;
-  margin-bottom: 40px;
   background: var(--card-bg);
   padding: 30px;
   border-radius: 20px;
